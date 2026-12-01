@@ -39,7 +39,8 @@ apt update -y && apt upgrade -y && apt install -y wget curl git && wget -q https
 
 https://youtu.be/5oyRchPMzJc?si=5n9sxwrbrn2y4URd
 
-href="https://wa.me/6281450330727" target=”_blank”><img src="https://img.shields.io/static/v1?style=for-the-badge&logo=Whatsapp&label=Whatsapp&message=Click%20Here&color=green"></a><br>
+<a href="https://t.me/AryaBlitar" target=”_blank”><img src="https://img.shields.io/static/v1?style=for-the-badge&logo=Telegram&label=Telegram&message=Click%20Here&color=blue"></a><br><a href="https://wa.me/6281450330727" target=”_blank”><img src="https://img.shields.io/static/v1?style=for-the-badge&logo=Whatsapp&label=Whatsapp&message=Click%20Here&color=green"></a><br>
+
 
 ### LINK ALL OS
 ````
