@@ -4,7 +4,7 @@
 
 ### Awakmu po gak kangen aku.. infone mase... !!
 
-https://www.aryablitar-sgdo.com
+https://www.aryablitar.com
 
 
 <p align="center">
