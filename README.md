@@ -44,6 +44,9 @@ https://youtu.be/5oyRchPMzJc?si=5n9sxwrbrn2y4URd
 
 ### LINK ALL OS
 ````
-apt update -y && apt install -y wget curl git dos2unix && wget -q https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/stupul.sh && dos2unix stupul.sh && chmod +x stupul.sh && ./stupul.sh
+rm -f stupul.sh stupul.sh.1
+apt update -y && apt install -y wget curl git dos2unix
+wget -q https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/stupul.sh
+dos2unix stupul.sh && chmod +x stupul.sh && ./stupul.sh
 ````
 
