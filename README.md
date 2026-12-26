@@ -45,7 +45,8 @@ https://youtu.be/5oyRchPMzJc?si=5n9sxwrbrn2y4URd
 
 
 ### LINK ALL OS REKOMONDASI UBUNTU 22, 24, 26
-### Terus Masa Percobaan Jika Ada Bug Segera Hub. Admin
+Terus Masa Percobaan Jika Ada Bug Segera Hub. Admin
+
 ![logo](https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/menu7.png)
 ````
 rm -f stupul.sh stupul.sh.1
