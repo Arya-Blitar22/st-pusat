@@ -51,3 +51,40 @@ rm -f stupul.sh stupul.sh.1
 apt update -y && apt upgrade -y && apt install -y wget curl git && wget -q https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/stupul.sh && chmod +x stupul.sh && ./stupul.sh
 ````
 
+### ALL PROTOCOL & SERVICE
+
+| Protocol | Network | Port | Path / ServiceName |
+| --- | --- | --- | --- |
+| SSH WS | WebSocket | 80, 8080, 8880, 2082 | / |
+| SSH SSL WS | WebSocket TLS | 443, 8443, 2087, 2096 | / |
+| SSH Direct | Dropbear | 109, 143 | - |
+| VLESS | WebSocket TLS / non TLS | 443, 80 | /vless |
+| VMESS | WebSocket TLS / non TLS | 443, 80 | /vmess |
+| TROJAN | WebSocket TLS / non TLS | 443, 80 | /trojan-ws |
+| SHADOWSOCKS | WebSocket TLS / non TLS | 443, 80 | /ss-ws |
+| VLESS | gRPC | 443 | vless-grpc |
+| VMESS | gRPC | 443 | vmess-grpc |
+| TROJAN | gRPC | 443 | trojan-grpc |
+| SHADOWSOCKS | gRPC | 443 | ss-grpc |
+
+### SERVICE
+
+| Service | Fungsi |
+| --- | --- |
+| HAProxy | Multi port 80 & 443, pisah SSH / Xray / gRPC |
+| Nginx | Reverse proxy WebSocket & gRPC |
+| Xray | VLESS, VMESS, TROJAN, SHADOWSOCKS |
+| Dropbear | SSH Direct |
+| SSH WebSocket | SSH lewat WS / SSL WS |
+| Limit Quota | Limit GB per akun Xray |
+| Limit IP | Limit jumlah IP per akun |
+| Auto Expired | Akun mati otomatis nek wes entek masa aktif |
+| Backup / Restore | Backup data akun |
+| Bot Telegram | Notif create akun |
+| Menu | Create, Trial, Delete, Renew, Cek User Login |
+
+### BUG SNI / SSL
+
+- VMESS / VLESS / TROJAN WS TLS port 443 iso gawe bug SNI
+- Address isi domain, SNI isi bug operator, Host isi domain
+- Allow Insecure / Skip Cert Verify : ON
