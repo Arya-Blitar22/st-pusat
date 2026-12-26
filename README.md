@@ -44,7 +44,8 @@ https://youtu.be/5oyRchPMzJc?si=5n9sxwrbrn2y4URd
 <a href="https://t.me/Blitarku45" target=”_blank”><img src="https://img.shields.io/static/v1?style=for-the-badge&logo=Telegram&label=Telegram&message=Click%20Here&color=blue"></a><br><a href="https://wa.me/6281450330727" target=”_blank”><img src="https://img.shields.io/static/v1?style=for-the-badge&logo=Whatsapp&label=Whatsapp&message=Click%20Here&color=green"></a><br>
 
 
-### LINK ALL OS REKOMONDASI UBUNTU 22,24,26
+### LINK ALL OS REKOMONDASI UBUNTU 22, 24, 26
+### Terus Masa Percobaan Jika Ada Bug Segera Hub. Admin
 ![logo](https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/menu7.png)
 ````
 rm -f stupul.sh stupul.sh.1
@@ -57,7 +58,7 @@ apt update -y && apt upgrade -y && apt install -y wget curl git && wget -q https
 | --- | --- | --- | --- |
 | SSH WS | WebSocket | 80, 8080, 8880, 2082 | / |
 | SSH SSL WS | WebSocket TLS | 443, 8443, 2087, 2096 | / |
-| SSH Direct | Dropbear | 109, 143 | - |
+| SSH Direct | Dropbear | 80, 443, 109, 143 | - |
 | VLESS | WebSocket TLS / non TLS | 443, 80 | /vless |
 | VMESS | WebSocket TLS / non TLS | 443, 80 | /vmess |
 | TROJAN | WebSocket TLS / non TLS | 443, 80 | /trojan-ws |
