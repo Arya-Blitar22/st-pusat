@@ -46,6 +46,7 @@ https://youtu.be/5oyRchPMzJc?si=5n9sxwrbrn2y4URd
 
 ### LINK ALL OS REKOMONDASI UBUNTU 22, 24, 26
 Terus Masa Percobaan Jika Ada Bug Segera Hub. Admin
+Jika Gagal install sertifikat ssl gagal / nginx haproxy off bisa install ulang
 
 ![logo](https://raw.githubusercontent.com/Arya-Blitar22/st-pusat/main/menu7.png)
 ````
