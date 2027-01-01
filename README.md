@@ -20,11 +20,6 @@ apt update -y && apt upgrade -y && apt install -y wget curl git && wget -q https
 <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&lines=S+C+R+I+P+T++A+R+Y+A++B+L+I+T+A+R" />
 </p>
 
-
-SCRIPT HAPROXY GRATIS TIDAK PERLU IJIN IP SAYANK.. DEBIAN 10,11 / UBUNTU 20.18, 20.04 LANGSUNG INSTALL AJA!!!
-REKOMONDASI MAKEK DOMAIN SENDIRI.
-
-
 ### Bisa Donasi Seikhlasnya 🤣
 
 Versi Enteng No Udp,slowdns,noobzvpn.no limit V2
