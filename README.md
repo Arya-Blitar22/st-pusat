@@ -6,7 +6,7 @@
 
 https://www.aryablitar.com
 
-### LINK ALL OS TES DEBIAN 12, UBUNTU 22, 24, 26
+### LINK ALL OS TES DEBIAN 12,13, UBUNTU 22, 24, 26
 Terus Masa Percobaan Jika Ada Bug Segera Hub. Admin
 
 Jika Gagal install sertifikat ssl gagal / nginx haproxy off bisa install ulang
